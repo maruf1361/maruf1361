@@ -1,16 +1,15 @@
-## Hi there 👋
+## Maruf Bin Faruque Payel
 
-<!--
-**maruf1361/maruf1361** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Product engineer and founder. I build full-stack tools for non-technical teams at Williams College, and my own products on the side.
 
-Here are some ideas to get you started:
+**What I've built**
+- **PiDoc**: Google Docs with AI for STEM. 1st place (of 25 teams) at Williams Venture Pitch; 6M Instagram views in 4 days.
+- **Ukieo**: an infinite canvas that chains 35+ AI models (GPT-5, Claude, Gemini, Veo, Sora, Kling) under one subscription. Next.js, React Flow, FastAPI, Celery, Redis.
+- **[NewsCaster AI](https://github.com/maruf1361/NewsCaster)**: personalized AI news podcasts. Won HackWilliams 2026.
+- **Williams Alumni Directory**: a LinkedIn-style network for 35,000 alumni, students and staff. I owned design and front end on a two-person team.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Stack:** TypeScript · Python · SQL · Next.js · React · FastAPI · Celery · Redis · Docker · AWS · Vercel · Railway
+
+Most of my work lives in private repos. Happy to walk through any of it.
+
+[LinkedIn](https://www.linkedin.com/in/marufbfpayel)
